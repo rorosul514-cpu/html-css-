@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macaron Boutique</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">
+            Macaron
+            <span>Sweet Moments ♥</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#flavors">Flavors</a>
+            <a href="#about">About</a>
+           <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+       <div class="cart">
+    🛒
+    <span id="cartCount">0</span>
+</div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-text">
+
+            <p class="welcome">WELCOME TO</p>
+
+            <h1>Macaron ♡</h1>
+
+            <h3>A LITTLE BITE OF HAPPINESS</h3>
+
+            <p class="description">
+                Discover our delicious macarons,
+                made with love and the finest ingredients.
+            </p>
+
+            <a href="#flavors" class="btn">Shop Now →</a>
+
+        </div>
+
+       <div class="hero-image">
+
+    <video autoplay muted loop playsinline>
+        <source src="صوره\🎀🌷.mp4" type="video/mp4">
+    </video>
+
+</div>
+
+    </section>
+
+     <!-- Flavors Section -->
+    <section class="flavors" id="flavors">
+
+        <h2>Our Flavors ♡</h2>
+
+        <div class="category-buttons">
+    <button class="category-btn active" onclick="showCategory('macarons', this)">
+        Macarons
+    </button>
+
+    <button class="category-btn" onclick="showCategory('cakes', this)">
+        Macaron Cakes
+    </button>
+</div>
+
+        <div class="cards">
+
+         <div class="card" data-category="macarons">
+        
+                <img src="صوره/6bc27035f6fbfe8393da47e71d324de1.jpg">alt="Cherry Macaron">
+                <h3>Cherry</h3>
+                <p>$9.00</p>
+                <button>+</button>
+            </div>
+
+            <div class="card" data-category="macarons">
+                <img src="صوره\0537638f5ffb5f274133f97c24efb341.jpg" alt="Blueberry Macaron">
+                <h3>Blueberry</h3>
+                <p>$3.50</p>
+                <button>+</button>
+            </div>
+
+            
+            <div class="card" data-category="macarons">
+                <img src="صوره\adebec3cb8e9dceab7bb9b3790d80939.jpg" alt="Pistachio Macaron">
+                <h3>Pistachio</h3>
+                <p>$9.50</p>
+                <button>+</button>
+            </div>
+
+            
+            <div class="card" data-category="macarons">
+                <img src="صوره\d9d00b7674c66d939fc88c6ef99ec957.jpg" alt="Strawberry Macaron">
+                <h3>Strawberry</h3>
+                <p>$4.00</p>
+                <button>+</button>
+            </div>
+
+              
+            <div class="card" data-category="macarons">
+                <img src="صوره/0bc999161adda50ccc98403589d35fad.jpg" alt="Caramel Macaron">
+                <h3>Caramel</h3>
+                <p>$3.50</p>
+                <button>+</button>
+            </div>
+
+            
+            <div class="card" data-category="macarons">
+                <img src="صوره\6fbdb54a9e5dcdd1e9b9c0e352e45871.jpg" alt="Raspberry Macaron">
+                <h3>Raspberry</h3>
+                <p>$5.00</p>
+                <button>+</button>
+            </div>
+
+            
+            <div class="card" data-category="macarons">
+                <img src="صوره\8f69471845ee52ac6e48d2ebe977a073.jpg" alt="Chocolate Macaron">
+                <h3>Chocolate</h3>
+                <p>$6.50</p>
+                <button>+</button>
+            </div>
+
+             
+            <div class="card" data-category="macarons">
+                <img src="صوره\55c9f1bf86a22d466731f9bc3c693c10.jpg" alt="vanilla Macaron">
+                <h3>Vanilla</h3>
+                <p>$3.00</p>
+                <button>+</button>
+            </div>
+
+            
+            <div class="card" data-category="macarons">
+                <img src="صوره\b1184acbc5054bdade8dc1e382847705.jpg" alt="coffee Macaron">
+                <h3>Coffee</h3>
+                <p>$3.50</p>
+                <button>+</button>
+            </div>
+
+             
+            <div class="card" data-category="macarons">
+                <img src="صوره\1bf62db1585ebd0f5dbf06bffdfb604f.jpg" alt="Fig Macaron">
+                <h3>Fig</h3>
+                <p>$8.00</p>
+                <button>+</button>
+            </div>
+
+                
+            <div class="card" data-category="macarons">
+                <img src="صوره\3e9c2109ab816febe9df5d0ffb3240a5.jpg" alt="Lotus Macaron">
+                <h3>Lotus</h3>
+                <p>$9.50</p>
+                <button>+</button>
+            </div>
+
+                 
+            <div class="card" data-category="macarons">
+                <img src="صوره\4d822873e16c1dfb340570ec952f9117.jpg" alt="Blackberry Macaron">
+                <h3>Blackberry</h3>
+                <p>$10.00</p>
+                <button>+</button>
+            </div>
+
+        
+        
+
+           
+            <!-- Macaron Cakes -->
+
+       <div class="card" data-category="cakes">
+
+      <img src="صوره\c69bb052c997b6712afb80ed439c0916.jpg" alt="Caramel Macaron Cake">
+
+     <h3>Caramel Macaron Cake</h3>
+
+     <p>$25.00</p>
+
+     <button>+</button>
+
+        </div>
+       
+
+<div class="card" data-category="cakes">
+
+    <img src= "صوره\6287f69ba66c068e8b1d63f8dfd8dbb9.jpg" alt="Pistachio Raspberry Macaron Cake">
+
+    <h3>Pistachio Raspberry Cake</h3>
+
+    <p>$30.00</p>
+
+    <button>+</button>
+
+</div>
+
+
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\0361c0356b28121b3620e8e243ed150c.jpg" alt="Coffee Chocolate Macaron Cake">
+
+    <h3>Coffee Chocolate Cake</h3>
+
+    <p>$28.00</p>
+
+    <button>+</button>
+
+</div>
+
+
+
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره/236597ad9419b2a618642669cd9ac004.jpg" alt="Red Velvet Macaron Cake">
+
+    <h3>Red Velvet Cake</h3>
+
+    <p>$32.00</p>
+
+    <button>+</button>
+
+</div>
+
+
+
+<div class="card" data-category="cakes">
+
+    <img src="C:\Users\HP\Desktop\Macron.html\صوره\1e34e99d6d3ba7421d3187cbd0be8184.jpg"
+         alt="White Chocolate Berry Macaron Cake">
+
+    <h3>White Chocolate Berry Cake</h3>
+
+    <p>$30.00</p>
+
+    <button>+</button>
+</div>
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\d99200c6771b89b6c881fe624b6196d9.jpg" alt=" Chocolate Macaron Cake">
+
+    <h3> Chocolate Macaron Cake</h3>
+
+    <p>$30.00</p>
+
+    <button>+</button>
+
+</div>
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\8f218d1365a06f6d80fb327d36ed4193.jpg"
+         alt="Birthday Sprinkle Macaron Cake">
+
+    <h3>Birthday Vanilla Cake</h3>
+
+    <p>$45.00</p>
+
+    <button>+</button>
+
+</div>
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\7db595281cb9b460030137cc0c2f134c.jpg"
+         alt="Pink Rose Macaron Cake">
+
+    <h3>Pink Rose Macaron Cake</h3>
+
+    <p>$35.00</p>
+
+    <button>+</button>
+
+</div>
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\f5f36f08b370a3d6a954cb5f88809ae5.jpg"
+         alt="Birthday Sprinkle Macaron Cake">
+
+    <h3>Blueberry Macaron Cake</h3>
+
+    <p>$59.00</p>
+
+    <button>+</button>
+
+</div>
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\f9b936fe09df150aa40f4c11ca57d047.jpg"
+         alt="Birthday Sprinkle Macaron Cake">
+
+    <h3>Mango Macaron Cake</h3>
+
+    <p>$40.00</p>
+
+    <button>+</button>
+
+</div>
+
+
+
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\c8581224cd94eea0b1aa4e6f3a346a0f.jpg"
+         alt="Birthday Sprinkle Macaron Cake">
+
+    <h3>Birthday Sprinkle Cake</h3>
+
+    <p>$30.00</p>
+
+    <button>+</button>
+
+</div>
+
+
+
+
+
+<div class="card" data-category="cakes">
+
+    <img src="صوره\cb5d3ef9bf1d8b54712d0e52b8a9eeb1.jpg"
+         alt="Birthday Sprinkle Macaron Cake">
+
+    <h3>Blueberry Lavender Macaron Cake</h3>
+
+    <p>$60.00</p>
+
+    <button>+</button>
+
+</div>
+ </div>    
+
+    
+
+
+<!-- About Us -->
+
+<section class="about" id="about">
+
+
+    <!-- About Text -->
+
+    <div class="about-content">
+
+        <div class="about-text">
+
+            <span>✦ OUR STORY</span>
+
+            <h2>About Our Macaron Boutique</h2>
+
+            <p>
+                We create delicious handmade macarons
+                designed to bring sweetness and happiness
+                to every moment.
+
+                Every macaron is carefully prepared
+                with love, fresh ingredients and unique
+                flavors to make your day special.
+            </p>
+
+
+            
+
+    
+
+        </div>
+
+
+        <!-- Statistics -->
+
+        <div class="about-stats">
+
+            <div class="stat">
+                <h2>3+</h2>
+                <p>Years of Sweetness</p>
+            </div>
+
+            <div class="stat">
+                <h2>12+</h2>
+                <p>Unique Flavors</p>
+            </div>
+
+            <div class="stat">
+                <h2>500+</h2>
+                <p>Happy Customers</p>
+            </div>
+
+            <div class="stat">
+                <h2>100%</h2>
+                <p>Made With Love</p>
+            </div>
+
+        </div>
+<div class="about-video">
+
+        <video autoplay muted loop playsinline >
+
+            <source src="صوره\These_pink_strawberry_macarons_went_down_a_treat_at_a_recent_baby.mp4" type="video/mp4">
+
+        </video>
+
+    </div>
+    </div>
+
+</section>
+
+  <!-- Gallery Section -->
+
+<section class="gallery" id="gallery">
+
+    <h2>Our Sweet Gallery ♡</h2>
+
+    <p>Beautiful macarons, made with love!</p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-track" id="galleryTrack">
+
+            <img src="صوره\0585cafcb52390d109d8fab1e393c765.jpg" alt="Macaron">
+
+            <img src="صوره\993f3d8369ab1c56ee069d950dc77684.jpg"alt="Macaron">
+
+            <img src="صوره\7a82d1b773662f1a531421ae38be2bbb.jpg" alt="Macaron">
+
+            <img src="صوره\e5a40e611e5141a7b8cf7ac4e0db7be7.jpg" alt="Macaron">
+
+            <img src="صوره\8285cf07df7aea2e952f57a814c4a091.jpg" alt="Macaron">
+
+            <img src="صوره\0203019e083b05f913cfe12cb776b3ca.jpg" alt="Macaron">
+
+              <img src="صوره\c01e3d6a994c395315462747c97a90eb.jpg"alt="Macaron">
+
+              <img src="صوره\4c0e0d7e92648c4988d8151d985a3668.jpg" alt="Macaron">
+
+              <img src="صوره\c32fb68305f5dc8ca111130a7dec6d66.jpg"  alt="Macaron">
+
+              <img src="صوره\0abe8d8e56089240613b00980032219a.jpg"  alt="Macaron">
+
+              <img src="صوره\93e9793e4da7b0c60366dd4398a9e346.jpg"  alt="Macaron">
+
+               <img src="صوره\d64e47125f9743792e0181eaa12b4b4e.jpg"  alt="Macaron">
+
+                 <img src="صوره\f4b9694e7dbb7219348c9c008bdd235e.jpg"  alt="Macaron">
+
+                  <img src="صوره\e4f6f126e0797bdcefef838376b7444f.jpg" alt="Macaron">
+
+            
+
+        </div>
+
+    </div>
+
+    
+
+</section>
+
+<!-- Store Features -->
+
+<section class="features">
+
+    <div>♡ Secure Payment</div>
+
+    <div>🚚 Fast Delivery</div>
+
+    <div>↩ Easy Returns</div>
+
+    <div>✿ Fresh Macarons</div>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Brand -->
+
+        <div class="footer-brand">
+
+            <h2>Macaron Boutique</h2>
+
+            <p>
+                Delicious handmade macarons
+                crafted with love, sweetness
+                and the finest ingredients.
+            </p>
+
+            <div class="social">
+
+                <a href="#">Instagram</a>
+
+                <a href="#">Facebook</a>
+
+                <a href="#">TikTok</a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Collections -->
+
+        <div class="footer-links">
+
+            <h3>Collections</h3>
+
+            <a href="#flavors">Our Flavors</a>
+
+            <a href="#gallery">Gallery</a>
+
+            <a href="#about">About Us</a>
+
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <!-- Contact -->
+
+        <div class="footer-contact" id="contact">
+
+            <h3>Contact</h3>
+
+            <p>macaron@gmail.com</p>
+
+            <p>+218 91 000 0000</p>
+
+            <p>Tripoli - Libya</p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            © 2026 MACARON BOUTIQUE
+            - All Rights Reserved
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- Email Button -->
+
+<button class="email-button" onclick="openContact()">
+    ✉
+</button>
+
+
+<!-- Contact Popup -->
+
+<div class="contact-overlay" id="contactPopup">
+
+    <div class="contact-box">
+
+        <button class="close-btn" onclick="closeContact()">×</button>
+
+        <span>✦ GET IN TOUCH</span>
+
+        <h2>Contact Us</h2>
+
+        <form>
+
+            <input type="text" placeholder="Enter your name" required>
+
+            <input type="email" placeholder="Enter your email" required>
+
+            <textarea placeholder="Write your message..." required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
